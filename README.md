@@ -26,15 +26,15 @@ Feel free to look around my repos, steal an idea, or open an issue if you spot s
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=blue" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=emad611985&style=flat-square&color=blue" alt="profile views"/>
 </p>
 
 <!--
 Optional additions you can enable:
 
-1) GitHub Stats Cards (replace YOUR_USERNAME):
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=cobalt)](https://github.com/YOUR_USERNAME)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=cobalt)](https://github.com/YOUR_USERNAME)
+1) GitHub Stats Cards (replace emad611985):
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=emad611985&show_icons=true&theme=cobalt)](https://github.com/emad611985)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=emad611985&layout=compact&theme=cobalt)](https://github.com/emad611985)
 
 2) Tech badges:
 ![Arch](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=archlinux&logoColor=white)
@@ -42,5 +42,5 @@ Optional additions you can enable:
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
 3) Snake animation on profile:
-[![Snake animation](https://github.com/YOUR_USERNAME/raw/output/github-contribution-grid-snake.svg)](https://github.com/YOUR_USERNAME)
+[![Snake animation](https://github.com/emad611985/raw/output/github-contribution-grid-snake.svg)](https://github.com/emad611985)
 -->
